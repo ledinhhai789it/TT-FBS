@@ -1,0 +1,6 @@
+{"params": "(k,l)=(6,6), d=512, q=18014398509481951, ternary uniform secret/error",
+ "script": "pq-crystals/security-estimates MLWE_security.py, STEPS_m=1 (default)",
+ "primal_quantum": {"m": 2944, "beta": 560, "bits": 148.54},
+ "dual_classical": {"m": 2908, "beta": 559, "bits": 163.50},
+ "dual_quantum": {"m": 2908, "beta": 559, "bits": 148.28},
+ "note": "Same beta and bits as the STEPS_m=16 run (559, 163/148)."}

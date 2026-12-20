@@ -1,0 +1,8 @@
+liboqs-python faulthandler is disabled
+/Users/quochuyle/ttfbs-venv/lib/python3.12/site-packages/oqs/__init__.py:1: UserWarning: liboqs version (major, minor) 0.15.0 differs from liboqs-python version 0.16.0
+  from oqs.oqs import (
+2 {'client_ms': 45.77464385147323, 'server_issue_ms': 37.32656140200561, 'server_accept_ms': 8.490287503809668, 'issuance_bytes': 112988.0}
+4 {'client_ms': 62.866718671284616, 'server_issue_ms': 71.10310420248425, 'server_accept_ms': 8.427817774645519, 'issuance_bytes': 145160.4}
+8 {'client_ms': 124.47630412862054, 'server_issue_ms': 170.1279541484837, 'server_accept_ms': 8.450388575147372, 'issuance_bytes': 280837.8}
+16 {'client_ms': 220.92980947563774, 'server_issue_ms': 325.6832498802396, 'server_accept_ms': 8.461318751506042, 'issuance_bytes': 495878.8}
+{'lbs_keygen': [13.28066700079944, 0.9498510304140082], 'lbs_commit': [6.189000501763076, 0.09490620476610599], 'lbs_challenge': [8.926415990572423, 6.026921160667145], 'lbs_respond': [0.8108754991553724, 0.32151320596059174], 'signer_abort_rate': 0.5766666666666667, 'lbs_full_session_ms': 56.09731832984835, 'user_abort_rate': 0.13793103448275862, 'lbs_verify': [8.40718750259839, 0.0923162447913312], 'sizes': {'pk': 20768, 'sig': 36896, 'Y': 20736, 'c': 768, 'z': 25344}, 'escrow_make_5': [0.060208505601622164, 0.006040908060816667], 'trace_3of5': [0.0407705083489418, 0.0038544040962242457], 'escrow_bytes': 5520, 'ML-DSA-44': {'keygen': [0.03614550223574042, 0.0008140174378869167], 'sign': [0.0925210042623803, 0.07212783462525889], 'verify': [0.03875000402331352, 0.0011991764248906233], 'pk': 1312, 'sig': 2420}, 'mu_bytes': 8020, 'submission_bytes': 48648}

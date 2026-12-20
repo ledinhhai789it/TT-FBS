@@ -1,0 +1,109 @@
+{
+ "regression": {
+  "frame_own_epk": {
+   "accepted": true,
+   "traced_to": null
+  },
+  "frame_victim_epk": {
+   "accepted": false
+  },
+  "second_token_same_round": false
+ },
+ "e2e": [
+  {
+   "round": 1,
+   "accepted": 70,
+   "dropped": 1,
+   "traced": [],
+   "traced_malicious": 0,
+   "traced_honest": 0,
+   "bias": 1.1837202663741102,
+   "mape": 18.259018444720976
+  },
+  {
+   "round": 2,
+   "accepted": 70,
+   "dropped": 2,
+   "traced": [],
+   "traced_malicious": 0,
+   "traced_honest": 0,
+   "bias": 0.3719885208085623,
+   "mape": 15.206657661495967
+  },
+  {
+   "round": 3,
+   "accepted": 70,
+   "dropped": 10,
+   "traced": [
+    "meter-60",
+    "meter-62",
+    "meter-63",
+    "meter-64",
+    "meter-65",
+    "meter-66",
+    "meter-67",
+    "meter-68",
+    "meter-69"
+   ],
+   "traced_malicious": 9,
+   "traced_honest": 0,
+   "bias": 0.353362754413266,
+   "mape": 13.923615053001532
+  },
+  {
+   "round": 4,
+   "accepted": 61,
+   "dropped": 0,
+   "traced": [],
+   "traced_malicious": 0,
+   "traced_honest": 0,
+   "bias": 0.20923274323543908,
+   "mape": 13.058792428894236
+  },
+  {
+   "round": 5,
+   "accepted": 61,
+   "dropped": 1,
+   "traced": [],
+   "traced_malicious": 0,
+   "traced_honest": 0,
+   "bias": 0.6561934700344615,
+   "mape": 12.583023280721772
+  },
+  {
+   "round": 6,
+   "accepted": 61,
+   "dropped": 1,
+   "traced": [
+    "meter-61"
+   ],
+   "traced_malicious": 1,
+   "traced_honest": 0,
+   "bias": 0.5966443730085617,
+   "mape": 12.134710797521771
+  }
+ ],
+ "cheat": [
+  {
+   "K": 2,
+   "trials": 200,
+   "caught": 116,
+   "succeeded": 84,
+   "framed_other": 0
+  },
+  {
+   "K": 4,
+   "trials": 200,
+   "caught": 156,
+   "succeeded": 44,
+   "framed_other": 0
+  },
+  {
+   "K": 8,
+   "trials": 200,
+   "caught": 176,
+   "succeeded": 24,
+   "framed_other": 0
+  }
+ ]
+}

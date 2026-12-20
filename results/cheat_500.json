@@ -1,0 +1,38 @@
+[
+ {
+  "K": 2,
+  "trials": 500,
+  "caught": 270,
+  "succeeded": 230,
+  "framed_other": 0,
+  "caught_pct": 54.0,
+  "wilson95": [
+   49.61743505261478,
+   58.32156799913801
+  ]
+ },
+ {
+  "K": 4,
+  "trials": 500,
+  "caught": 406,
+  "succeeded": 94,
+  "framed_other": 0,
+  "caught_pct": 81.2,
+  "wilson95": [
+   77.54216622802987,
+   84.38205757564177
+  ]
+ },
+ {
+  "K": 8,
+  "trials": 500,
+  "caught": 449,
+  "succeeded": 51,
+  "framed_other": 0,
+  "caught_pct": 89.8,
+  "wilson95": [
+   86.83647750455783,
+   92.15660286038228
+  ]
+ }
+]

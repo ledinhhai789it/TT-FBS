@@ -1,0 +1,10 @@
+chip: Apple M4 Pro
+model: Mac16,8
+cores: 12  (perf: 8)
+memory_GB: 24
+macOS: 15.6
+python: Python 3.12.16
+numpy: 2.5.5
+gmpy2: 2.3.2
+liboqs: 0.15.0 (OQS_USE_OPENSSL=OFF)
+date: 2026-12-19 22:05 +07
